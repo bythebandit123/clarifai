@@ -4,7 +4,6 @@
 
 A modern web application that automatically enhances user prompts with best practices in prompt engineering, powered by Llama 3.3 70B.
 
-![ClarifAI Interface](https://via.placeholder.com/800x400/0a0a0a/00ff88?text=ClarifAI+Interface)
 
 ---
 
@@ -98,13 +97,18 @@ python -m http.server 3000
 
 ```
 clarifai/
-│
-├── index.html          # Main HTML structure
-├── style.css           # Dark theme styling
-├── script.js           # Frontend logic
-├── app.py              # Flask backend
-├── README.md           # Documentation
-└── .gitignore          # Git ignore file
+├── backend/
+│   ├── app.py             # Flask API + Groq Integration
+│   ├── requirements.txt   # Dependency Manifest
+│   └── .env.example       # Environment Template
+├── frontend/
+│   ├── index.html         # Semantic HTML5 UI
+│   ├── styles.css         # Dark-mode / Modern CSS
+│   └── script.js          # Fetch API / UI State Management
+├──.gitignore             # Python/Environment exclusions
+├── README.md
+└── LICENSE.md
+
 ```
 
 ---
@@ -116,26 +120,6 @@ clarifai/
 3. **Wait for processing** (loading indicator appears)
 4. **Review the enhanced prompt** in the output section
 5. **Click "Copy"** to copy the enhanced prompt
-
-### Example
-
-**Input:**
-```
-write a story about space exploration
-```
-
-**Output:**
-```
-# Task
-Write a comprehensive science fiction story exploring space exploration themes.
-
-# Requirements
-- Length: 1500-2000 words
-- Include: technical accuracy, character development, world-building
-- Perspective: Third-person limited or omniscient
-- Tone: Thought-provoking and immersive
-...
-```
 
 ---
 
@@ -184,7 +168,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## Acknowledgments
 
-- Llama 3.3 70B by Meta AI
+- llama-3.3-70b-versatile by Meta AI
 - Inspired by modern prompt engineering practices
 - UI design influenced by Linear, Vercel, and GitHub
 
