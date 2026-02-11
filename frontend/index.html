@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClarifAI - Prompt Enhancement</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="logo">Clarif<span class="logo-accent">AI</span></h1>
+            <p class="tagline">Prompt engineering. Automated.</p>
+        </header>
+
+        <div class="input-wrapper">
+            <label for="input">Input</label>
+            <textarea 
+                id="input" 
+                placeholder="write a story about space exploration..."
+                maxlength="5000"
+                spellcheck="false"
+            ></textarea>
+            <div class="meta">
+                <span class="hint">
+                    <span class="kbd">Ctrl</span>
+                    <span class="kbd">Enter</span>
+                    to enhance
+                </span>
+                <span class="char-count">
+                    <span id="count">0</span>/5000
+                </span>
+            </div>
+        </div>
+
+        <div class="actions">
+            <button class="btn-primary" id="enhanceBtn">
+                Enhance
+            </button>
+            <button class="btn-secondary" id="clearBtn">
+                Clear
+            </button>
+        </div>
+
+        <div class="status" id="status"></div>
+
+        <div class="output" id="output">
+            <div class="output-header">
+                <span class="output-label">Output</span>
+                <button class="btn-copy" id="copyBtn">Copy</button>
+            </div>
+            <div class="output-content" id="result"></div>
+        </div>
+
+        <footer class="footer">
+            <div>&copy; 2026 ClarifAI</div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
